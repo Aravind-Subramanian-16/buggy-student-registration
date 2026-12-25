@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student directory | Campus Registry</title>
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script></head>
+<body data-page="students">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-shell">
+<a class="brand" href="/" aria-label="Campus Registry home"><span class="brand-mark" aria-hidden="true">C</span><span>Campus<span class="brand-sub"> Registry</span></span></a>
+<nav aria-label="Main navigation" id="navigation"><a href="/" aria-current="false">Home</a><a href="/login">Login</a><a class="button small" href="/register">Register</a></nav>
+</div></header>
+<main class="container" id="main"><section class="page-head"><div><div class="eyebrow">ADMIN WORKSPACE</div><h1>Student directory</h1><p class="muted">Find and maintain registered student records.</p></div><a class="button secondary" href="/dashboard">Back to dashboard</a></section><div id="status" role="status" class="notice" hidden></div><div id="error" role="alert" class="notice error" hidden></div><section class="panel table-panel"><div class="table-toolbar"><div><h2>All students</h2><p id="result-count" class="muted" aria-live="polite">Loading records…</p></div><form id="search-form" class="search"><label for="search">Search students</label><div class="search-controls"><input id="search" type="search" name="search" placeholder="Name, roll number or course" maxlength="100"><button class="button small" type="submit">Search</button><button class="button secondary small" id="clear-search" type="button">Clear</button></div></form></div><div class="table-scroll" role="region" aria-label="Student records" tabindex="0"><table><thead><tr><th>Name</th><th>Email</th><th>Roll number</th><th>Course</th><th>Phone</th><th>Actions</th></tr></thead><tbody id="student-rows"><tr><td colspan="6">Loading students…</td></tr></tbody></table></div></section><dialog id="delete-dialog"><form method="dialog"><h2>Delete student?</h2><p id="delete-description"></p><p class="muted">This action cannot be undone.</p><div class="actions end"><button class="button secondary" value="cancel" autofocus>Cancel</button><button class="button danger" value="delete">Delete student</button></div></form></dialog></main>
+<footer class="site-footer"><div>Campus Registry <span>·</span> Student management system</div><div>College project</div></footer>
+</body></html>

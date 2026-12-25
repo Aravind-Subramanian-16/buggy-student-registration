@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Campus Registry</title>
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script></head>
+<body data-page="dashboard">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-shell">
+<a class="brand" href="/" aria-label="Campus Registry home"><span class="brand-mark" aria-hidden="true">C</span><span>Campus<span class="brand-sub"> Registry</span></span></a>
+<nav aria-label="Main navigation" id="navigation"><a href="/" aria-current="false">Home</a><a href="/login">Login</a><a class="button small" href="/register">Register</a></nav>
+</div></header>
+<main class="container" id="main"><section class="page-head"><div><div class="eyebrow">YOUR ACCOUNT</div><h1 id="welcome">Dashboard</h1><p class="muted" id="dashboard-intro">Loading your account…</p></div><span id="role-badge" class="tag"></span></section><div id="status" role="status" class="notice" hidden></div><div id="error" role="alert" class="notice error" hidden></div><section class="dashboard-grid"><article class="stat-card"><p>Total students</p><strong id="student-count" data-testid="student-count">—</strong><span>Registered student accounts</span></article><article class="panel action-card" id="admin-card" hidden><div class="feature-symbol">S</div><h2>Student directory</h2><p>Search and manage student records.</p><a href="/students" class="button">View students</a></article><article class="panel action-card"><span class="feature-symbol">P</span><h2>My profile</h2><p>View your account details and update your information.</p><a class="button secondary" href="/profile">View profile</a></article></section></main>
+<footer class="site-footer"><div>Campus Registry <span>·</span> Student management system</div><div>College project</div></footer>
+</body></html>

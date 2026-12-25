@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit student | Campus Registry</title>
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script></head>
+<body data-page="edit">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-shell">
+<a class="brand" href="/" aria-label="Campus Registry home"><span class="brand-mark" aria-hidden="true">C</span><span>Campus<span class="brand-sub"> Registry</span></span></a>
+<nav aria-label="Main navigation" id="navigation"><a href="/" aria-current="false">Home</a><a href="/login">Login</a><a class="button small" href="/register">Register</a></nav>
+</div></header>
+<main class="container" id="main"><section class="page-head"><div><div class="eyebrow">STUDENT RECORD</div><h1>Edit student</h1><p id="edit-intro" class="muted">Loading student details…</p></div><a id="back-link" class="button secondary" href="/profile">Cancel</a></section><section class="panel edit-panel"><div id="status" role="status" class="notice" hidden></div><div id="error" role="alert" class="notice error" hidden></div><form id="form" novalidate hidden><div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="name-error"><span class="field-error" id="name-error"></span></div><div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="16" aria-describedby="phone-error"><span class="field-error" id="phone-error"></span></div><div class="field"><label for="course">Course</label><input id="course" name="course" type="text"  required maxlength="100" aria-describedby="course-error"><span class="field-error" id="course-error"></span></div><button class="button" type="submit">Save changes</button></form></section></main>
+<footer class="site-footer"><div>Campus Registry <span>·</span> Student management system</div><div>College project</div></footer>
+</body></html>
